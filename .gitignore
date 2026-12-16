@@ -1,0 +1,57 @@
+# ---- virtual environments / editor clutter ----
+myenv/
+myvenv/
+.venv/
+venv/
+.ipynb_checkpoints/
+__pycache__/
+.env
+
+# ---- personal / private data ----
+Pandas/ram1.xlsx
+Pandas/r1.xlsx
+Pandas/r2.xlsx
+Pandas/Real life data cleaning.ipynb
+Project/image_classification/uploaded_WIN_*.jpg
+
+# ---- company sales data + MySQL password (tallydb notebooks) ----
+Project/Sales forecasting sql server/*.ipynb
+
+# ---- scraped YouTube page with embedded API keys (GitHub would block the push) ----
+Python practice/web scrapping.ipynb
+
+# ---- MongoDB program + database files (your .js / .ipynb notes still go up) ----
+MongoDb/bin/
+MongoDb/db1/
+MongoDb/journal/
+MongoDb/diagnostic.data/
+MongoDb/*.wt
+MongoDb/WiredTiger*
+MongoDb/mongod.lock
+MongoDb/storage.bson
+
+# ---- files over GitHub's 100 MB limit ----
+similarity.pkl
+similarity.npz
+Machine learning/twitter_data.csv
+Machine learning/Project/Advance project/Movies Recommendation system complete ombd/credits.csv
+
+# ---- big public datasets (re-downloadable; keeps the push under GitHub's 2 GB limit) ----
+LibriSpeech/
+FashionMNIST/
+Project/skin disease/output_dataset/
+Project/skin disease/Skin Cancer Dataset/
+Project/skin disease/dataset_train/
+Project/skin disease/dataset_test/
+Project/image_classification/seg_train/
+Project/image_classification/seg_pred/
+Project/image_classification/seg_test/
+
+# ---- original uncropped screenshots (show private sidebar); cropped copies are in proof/ ----
+screenshot/
+
+# ---- company / personal documents found in notebook outputs (removed from repo) ----
+Pandas/Pandas practice including real sales data.ipynb
+Pandas/Practice 15-06-2025.ipynb
+Pandas/Real life data set columns set index.ipynb
+Python practice/pdf reading/

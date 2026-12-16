@@ -1,0 +1,615 @@
+Username,Comment
+,"All the materials are given below https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main
+Visit https://www.krishnaik.in/liveclasses for more live classes"
+@awesomer747,Thank you sir! Because of you I got a job as a data analyst
+@sravanyadav2699,"Got placed in ml role, Thank you sir"
+@hedithameur2383,"The world should have so many people like you sir, your way of teaching is outstanding thank you for your time to educate the world"
+@moinalisyed4515,"ALERT!!!!!
+For a new person who is here to explore ML and thinking whether this video is good or its just another video which will waste your time. So believe me its best ever video on youtube from a Indian. Its totally worth to watch this and make notes. From Now onwards I am a big fan of Krish Naik"
+@ytritik-st7gr,"When you draw the line on your screen and then it will automatically become straight , that is the best example of application of best fit line (linear regression)"
+@RabiaAbdulQahar,I'm amazed by seeing your understanding with every algorithm. one day I'll also be able to do the same.
+@ishuman,"04:08:29 
+The Gini impurity is a measure of how often a randomly chosen element from the set would be incorrectly labeled if it was randomly labeled according to the distribution of labels in the subset. The Gini impurity can be computed by summing the probability of each item being chosen times the probability of a mistake in categorizing that item. It reaches its minimum (zero) when all cases in the node fall into a single target category.
+
+In the case of the Iris dataset, the root node contains all the instances, and if they are evenly distributed among the three classes (setosa, versicolor, virginica), the Gini impurity will be 0.667. This is because the probability of choosing an instance from any class is 1/3, and the probability of misclassifying it is 2/3 (since there are two other classes). The calculation is as follows:
+
+Gini Impurity = 1 - (1/3)^2 - (1/3)^2 - (1/3)^2 = 0.667
+
+This indicates that there is a 66.7% chance of misclassifying a randomly chosen element from the dataset if it was labeled according to the distribution of labels in the entire dataset.
+
+The code you provided is plotting the decision tree. The Gini impurity for each node is calculated during the creation of the decision tree, not during the plotting. The Gini impurity is shown on the plot for each node."
+@DreadDomain-q3c,This course is very easy to understand if you’ll have a high school  maths background . Thank you Krish Naik sir for explaining the concepts clearly.
+@ThePaullam328,Might be unpopular opinion but Krish is less boring and more coherent than Andrew Ng
+@tirtharoy4542,One of the best ML videos available in the internet. This video is crisp yet covers most of the topics of ML.. Also I like the way Krish explains theory part first and then explains the same using practical examples.
+@PratikKulkarni-x4r,"5:38:40 little correction the model performed well with training data; it has low bias
+and model performed poor with training data; it has high bias"
+@darshedits1732,"Hello sir, I'm delighted to inform you that I've secured my dream job as an AI/ML developer, despite being a fresher. Your video on machine learning was instrumental in my success, and I'm extremely grateful for your contribution to my learning journey."
+@solomonrajkumar5537,the way you teach is cake wake coaching... even a ground scratching beginner can shine in DS if they watch all your Video... Thank you!!!
+@Rustincohle88,52:00 The partial derivative for Theta 0(bias) is 1/m sigma (i=1 to n)(y(hat)-y) there will be no square after doing partial derivative
+@deepcontractor6968,Perfect binge watch for interview preparation. Thanks for uploading this Krish.
+@vipinsainilol,"Excellent session...everything about ML is summarised in a single video, which provides the complete picture of the elephant!"
+@SahilRajput-xe6uj,"Not recommended for beginners, but if you already have some knowledge and wants to revise concepts this is the best video. very clear and concise explation"
+@navaneethstark5966,"6hrs ago, I don't know machine learning . Classic"
+@SantoshKumar-hr3jz,Thanks!
+@shekharawate5898,For me this is the best video on krish channel...The knowledge and its  presentation at class level...The mastery over major and minute things at its best.May lord Shiva bless you with happiness brother. Kudos...
+@taufiq12334,5:38:30 youre interchanging the definition of high bias and low bias
+@BOPPUDIVENKATABALAJI,"Introduction to AI vs ML vs DL vs Data Science
+- Explanation of AI as creating applications without human intervention.
+- Supervised ML focuses on regression and classification problems.
+18:21  Linear Regression Basics
+- Definition of linear regression and its purpose in modeling relationships between variables.
+  Understanding Linear Regression Basics
+- Understanding intercept (theta 0) and slope (theta 1),
+  Cost Function in Linear Regression
+- Definition and significance of the cost function,
+  Impact of Theta 1 on Cost Function
+- Demonstrating the effect of different theta 1 values on the cost function,
+  Gradient Descent and Convergence Algorithm
+- Introduction to gradient descent as an optimization technique,
+  Gradient Descent Basics
+- Understanding gradient descent in machine learning,
+  Dealing with Local Minima
+- Addressing challenges posed by local minima in gradient descent,
+  Iterative Convergence
+- Iterative convergence process in gradient descent algorithms,
+  Performance Metrics in Linear Regression
+- Explaining the importance of R-squared and adjusted R-squared in evaluating model performance,
+  Overview of Regression Techniques
+- Introduction to ridge and lasso regression as regularization techniques,
+  Understanding Overfitting and Underfitting
+- Understanding overfitting and underfitting in machine learning,
+  Introducing Ridge and Lasso Regression
+- Introducing ridge and lasso regression for regularization purposes,
+  Linear Regression Assumptions and Standardization
+- Linear regression assumes linearity between variables and the target.
+  Introduction to Logistic Regression
+- Logistic regression is used for binary classification tasks.
+  Understanding Logistic Regression's Decision Boundary
+- Logistic regression's decision boundary is determined by the sigmoid function.
+  Logistic Regression Cost Function and Gradient Descent
+- Logistic regression cost function derivation and explanation,
+  Performance Metrics: Confusion Matrix and Accuracy Calculation
+- Detailed explanation of the confusion matrix in binary classification,
+  Handling Imbalanced Data in Classification
+- Definition and identification of imbalanced datasets in classification problems,
+  Precision, Recall, and F-Score: Choosing Metrics for Different Problems
+- Explanation of precision and recall metrics in classification evaluation,
+  Introduction to sklearn Linear Regression
+- Introduction to sklearn's linear regression model.
+  Dataset Loading and Preparation
+- Loading the Boston house pricing dataset from sklearn.
+  Data Splitting for Regression
+- Separating the dataset into independent (X) and dependent (y) features.
+  Cross Validation and Mean Squared Error Calculation
+- Explanation of cross-validation importance in machine learning model evaluation.
+  Introduction to Ridge Regression and Hyperparameter Tuning
+- Introduction to Ridge Regression as a method to mitigate overfitting in linear regression.
+  Ridge Regression Hyperparameter Tuning
+- Understanding Ridge Regression and its role in reducing overfitting,
+  Impact of Hyperparameters on Model Performance
+- Exploring the effect of different alpha values on Ridge Regression's performance,
+  Logistic Regression for Classification
+- Introduction to Logistic Regression for binary classification tasks,
+  Probability Fundamentals
+- Probability basics: Understanding independent and dependent events.
+  Conditional Probability
+- Explaining conditional probability using the example of drawing marbles.
+  Bayes' Theorem
+- Introduction to Bayes' Theorem and its significance in probability.
+  Applying Probability in Classification
+- Applying probability concepts (e.g., conditional probability) in classification problems.
+  Understanding Distance Metrics in Machine Learning
+- Understanding Euclidean and Manhattan distances,
+  Exploring Decision Trees for Classification and Regression
+- Decision tree structure and node representation,
+  Information Gain and Splitting Criteria in Decision Trees
+- Explaining entropy and Gini impurity as measures of impurity,
+  Understanding Entropy and Information Gain
+- Explained the concept of entropy in decision trees and how it relates to determining pure splits.
+  Using Information Gain for Feature Selection
+- Detailed the process of calculating information gain for different features in decision tree nodes.
+  Understanding Gini Impurity vs. Entropy
+- Explained the concept of Gini impurity as an alternative to entropy for decision tree construction.
+  Handling Numerical Features in Decision Trees
+- Explored how decision trees handle continuous (numerical) features using sorted feature values.
+  Hyperparameters in Decision Trees
+- Defined hyperparameters and their role in controlling decision tree complexity.
+  Decision Tree Visualization and Pruning Techniques
+- Understanding the structure of a decision tree through visualization.
+  Ensemble Techniques: Bagging and Boosting
+  Random Forest Classifier and Regressor
+- Solving overfitting in decision trees through ensemble learning.
+  Random Forest: Overview and Working
+- Random Forest combines multiple decision trees to create a generalized model with low bias and low variance.
+  - Combines predictions from multiple decision trees (ensemble method).
+  - Uses bootstrapping and feature sampling to train each tree on different subsets of data.
+  - Prevents overfitting present in individual decision trees.
+  Boosting Techniques: Introduction to Adaboost
+- Adaboost is a boosting technique that sequentially combines weak learners to form a strong learner.
+  - Begins by assigning equal weights to all training examples.
+  - Focuses on correcting misclassified examples in subsequent models.
+  - Uses weighted voting to combine outputs of weak learners into a final prediction.
+  Adaboost: Training Process and Weight Update
+- Adaboost updates weights of training examples based on the performance of each weak learner.
+  - Calculates the total error of each weak learner to determine performance.
+  - Adjusts weights of training examples to emphasize incorrectly classified instances.
+  - Normalizes weights to ensure they sum up to 1 for the next iteration of training.
+  Decision between Black Box and White Box Models
+- Decision trees are considered white box models because their splits are visible and interpretable.
+  Introduction to K-means Clustering
+- K-means clustering is an unsupervised learning method used to group similar data points together.
+  Understanding Centroids in K-means
+- Centroids in K-means represent the center of each cluster and are initially placed randomly.
+  Determining Optimal K in K-means Clustering
+- The elbow method is used to determine the optimal number of clusters (k) by plotting within-cluster sum of squares (WCSS) against different k values.
+  Hierarchical Clustering Overview
+- Understanding hierarchical clustering involves identifying clusters based on the longest vertical lines without horizontal intersections.
+  Time Complexity in Clustering Algorithms
+- Hierarchical clustering generally takes longer with large datasets due to dendrogram construction, compared to faster performance by k-means.
+  Validating Clustering Models
+- For clustering validation, methods like silhouette scores are crucial, quantifying cluster quality.
+  DBSCAN Clustering Essentials
+- DBSCAN identifies core points, border points, and noise points based on defined parameters like epsilon and min points.
+  Exploring K-Means Clustering and Silhouette Score
+- Explains the process of using K-Means clustering and evaluating it with silhouette scores.
+  Understanding Bias and Variance
+- Defines bias as a phenomenon influencing algorithm results towards or against a specific idea or training data.
+  Decision Tree Construction
+- Understanding binary decision tree creation in XGBoost,
+  Similarity Weight Calculation
+  Information Gain Computation
+  XGBoost Classifier Inference Process
+  Decision Tree - Splitting Based on Experience
+  Calculation of Similarity Weight and Information Gain
+  Regression Tree - Inference and Output
+  SVM - Marginal Planes and Hyperplanes
+  SVM Margin Maximization
+  SVM Optimization Objectives
+  SVM Decision Boundary Clarity"
+@PriyaMishraEngineer,"Thank you Krish and Team , a million of course in free of cost . Thank you"
+@rajeshdronavalli3636,Your explanation is really good and content wise excellent sir. Thanks for sharing your videos and roadmaps and End2end explanation interview point of view .
+@entertainment8067,"Sir, make a separate playlist on, Reinforcement learning, Deep reinforcement learning and imitaiton learning. thanks"
+@ssubodh6854,"Key points for quick navigation:
+
+00:48  Introduction to AI vs ML vs DL vs Data Science
+- Explanation of AI as creating applications without human intervention.
+- Supervised ML focuses on regression and classification problems.
+ 
+- Definition of linear regression and its purpose in modeling relationships between variables.
+ 
+- Understanding intercept (theta 0) and slope (theta 1),
+ 
+- Definition and significance of the cost function,
+ 
+- Demonstrating the effect of different theta 1 values on the cost function,
+ 
+- Introduction to gradient descent as an optimization technique,
+ 
+- Understanding gradient descent in machine learning,
+ 
+- Addressing challenges posed by local minima in gradient descent,
+ 
+- Iterative convergence process in gradient descent algorithms,
+ 
+- Explaining the importance of R-squared and adjusted R-squared in evaluating model performance,
+ 
+- Introduction to ridge and lasso regression as regularization techniques,
+ 
+- Understanding overfitting and underfitting in machine learning,
+ 
+- Introducing ridge and lasso regression for regularization purposes,
+ 
+- Linear regression assumes linearity between variables and the target.
+ 
+- Logistic regression is used for binary classification tasks.
+ 
+- Logistic regression's decision boundary is determined by the sigmoid function.
+ 
+- Logistic regression cost function derivation and explanation,
+ 
+- Detailed explanation of the confusion matrix in binary classification,
+ 
+- Definition and identification of imbalanced datasets in classification problems,
+ 
+- Explanation of precision and recall metrics in classification evaluation,
+ 
+- Introduction to sklearn's linear regression model.
+ 
+- Loading the Boston house pricing dataset from sklearn.
+ 
+- Separating the dataset into independent (X) and dependent (y) features.
+ 
+- Explanation of cross-validation importance in machine learning model evaluation.
+ 
+- Introduction to Ridge Regression as a method to mitigate overfitting in linear regression.
+ 
+- Understanding Ridge Regression and its role in reducing overfitting,
+ 
+- Exploring the effect of different alpha values on Ridge Regression's performance,
+ 
+- Introduction to Logistic Regression for binary classification tasks,
+ 
+- Probability basics: Understanding independent and dependent events.
+ 
+- Explaining conditional probability using the example of drawing marbles.
+ 
+- Introduction to Bayes' Theorem and its significance in probability.
+ 
+- Applying probability concepts (e.g., conditional probability) in classification problems.
+ 
+- Understanding Euclidean and Manhattan distances,
+ 
+- Decision tree structure and node representation,
+ 
+- Explaining entropy and Gini impurity as measures of impurity,
+ 
+- Explained the concept of entropy in decision trees and how it relates to determining pure splits.
+ 
+- Detailed the process of calculating information gain for different features in decision tree nodes.
+ 
+- Explained the concept of Gini impurity as an alternative to entropy for decision tree construction.
+ 
+- Explored how decision trees handle continuous (numerical) features using sorted feature values.
+ 
+- Defined hyperparameters and their role in controlling decision tree complexity.
+ 
+- Understanding the structure of a decision tree through visualization.
+ 
+ 
+- Solving overfitting in decision trees through ensemble learning.
+ 
+- Random Forest combines multiple decision trees to create a generalized model with low bias and low variance.
+  - Combines predictions from multiple decision trees (ensemble method).
+  - Uses bootstrapping and feature sampling to train each tree on different subsets of data.
+  - Prevents overfitting present in individual decision trees.
+ 
+- Adaboost is a boosting technique that sequentially combines weak learners to form a strong learner.
+  - Begins by assigning equal weights to all training examples.
+  - Focuses on correcting misclassified examples in subsequent models.
+  - Uses weighted voting to combine outputs of weak learners into a final prediction.
+ 
+- Adaboost updates weights of training examples based on the performance of each weak learner.
+  - Calculates the total error of each weak learner to determine performance.
+  - Adjusts weights of training examples to emphasize incorrectly classified instances.
+  - Normalizes weights to ensure they sum up to 1 for the next iteration of training.
+ 
+- Decision trees are considered white box models because their splits are visible and interpretable.
+ 
+- K-means clustering is an unsupervised learning method used to group similar data points together.
+ 
+- Centroids in K-means represent the center of each cluster and are initially placed randomly.
+ 
+- The elbow method is used to determine the optimal number of clusters (k) by plotting within-cluster sum of squares (WCSS) against different k values.
+ 
+- Understanding hierarchical clustering involves identifying clusters based on the longest vertical lines without horizontal intersections.
+ 
+- Hierarchical clustering generally takes longer with large datasets due to dendrogram construction, compared to faster performance by k-means.
+ 
+- For clustering validation, methods like silhouette scores are crucial, quantifying cluster quality.
+ 
+- DBSCAN identifies core points, border points, and noise points based on defined parameters like epsilon and min points.
+ 
+- Explains the process of using K-Means clustering and evaluating it with silhouette scores.
+ 
+- Defines bias as a phenomenon influencing algorithm results towards or against a specific idea or training data.
+ 
+- Understanding binary decision tree creation in XGBoost,
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Made with HARPA AI"
+@triptabhattacharjee7004,Thoroughly enjoyed the videos. I was able to get over the fear of learning ML as it made my learning process smooth. Thank you ️
+@hassyirl,Really great content right here; from the rudiments to the practical application is covered here regarding all the traditional ML Algorithms! Just Amazing Period.
+@huntingboy4278,1:13:13. Underfitting me High-bias & Low-var aayega @krish naik
+@garvitsapra1328,"For underfitting fitting models we have high bias and low variance, as bias means wrong prediction and variance means how the model is flexible enough to adapt to different datasets."
+@kamalch8928,An excellent and valuable 6 hours session on ML Algos. Very handy to make the learning process on ML smoother for the people who are new to it. Thank you Sir!!
+@gopibhoyar3,Completed entire video. Its a different feeling. Thank you Krish.
+@ewnetuabebe5059,"Thank you, Krish, for such an incredible Tutorial, Have you made all the PDF files available?"
+@yashjha3085,"5:38:43 When a machine performs well with the training dataset, it is said to have low bias."
+@zeroxia3642,Perfect Ml video all over YouTube... You're explanation is just amazing ... Thank you so much ( I'm now only at the beginning... many more to go )
+@mindofmagnet3373,Please be patient in this course . Definitely a awesome course
+@rishibakshi2004,thankyou for this amazing lecture sir..its currently 2:30 am at night and i just finished this whole lecture .... i must say i gained a lot ..thankyou
+@shailendrasen602,that's exactly what I'm waiting for. Thankyouu Soo Muuch Sir for Sparing That Muuchh Knowledge .
+@Musk-Singhal,2:49:15 -> We set dataset='balanced' when we want the class weights to be automatically assigned as per the class distribution.
+@nsgodgaming,"Hi Krish, thanks for making this. In this video you missed out PCA topic can you please make a video of that? And some detailed videos on model selection, feature selection & feature engineering."
+@alabibusuyi4492,Your presesentation and teaching is excellent!
+@deepakrawat5103,"@3:11:00 the explanation is slightly off, those are probabilities of Sunny given Yes. Because if you see it properly, there are 9 yes so 2/9 is the probability of it being Sunny if we know Tennis was played"
+@TreBlass,"I have a question around 1:25:40. You mentioned that we use Lasso to avoid less important features. The lower the slope, the lower is the modulus of that slope (or theta). 
+If I consider the mathematical definition, 
+in L2 Regularization: Cost is is J(theta) + lambda (sum of squares of thetas)
+and in L1 Regularization: Cost is is J(theta) + lambda (sum of modulus of thetas)
+So, if the absolute value of the slope is less than one, the square of it would be lesser, and hence we would be able to discard that feature more prominently. 
+Eg., (0.5)^2 = 0.25 < |0.5|
+
+
+
+Correct me if my understanding is wrong. Thanks"
+@sagarbadiger5554,"Hi Krish, I really appretiate your work, Your delivery is great, easy to undertand and remember.
+thanks for the great content."
+@TheInspirationVibe,"its a great session, sucessfully completed this course and taken notes of everything...thank you krish"
+@neerajasrinivasan3429,"Hi Krish. This video is very helpful and lots of fun to watch and it’s amazing that within such a short span of time you’ve completed sort of a bridge course on ML. Kudos to you ! However, I had a doubt that I would like to raise here. You mentioned in your video that Lasso Regularisation helps feature selection. If the theta or slope values are negligible, say close to zeros, then squaring them wouldn’t increase the values but decrease further right? Why can’t we do feature selection using ridge regularisation then? But for slopes greater than 1 this would make sense, however, in those cases we would not be able to neglect those right?"
+@matysics1995,Please check at 1:18:48 there is a calculation mistake. 0+1(2) = 3?
+@mukunthans3600,"Great explanations, Krish. I just started my data science prep and have been following you for a few days. This will be my second marathon after just finishing your statistics tutorial. It is a fun learning experience watching your lectures. Thanks again for your efforts!
+
+Please let me know if I am wrong. I have a query in the adjusted R square performance metric, explained around 1 hour into the video. According to the formula, When we substitute p=2, the value of adjusted Rsquare should be the same as that of Rsquare, right? However, you've shown it as lesser in your example, or is there a condition that we should only use adjusted Rsquare when the p-value is greater than 2."
+@HirvaMehta01,Thank you soo much Krish for summarising everything here.
+@Mani_Ratnam,Explanation of logistic regression was the most awesome explanation that i ever found.Thank you for the session Krish.
+@jiyabyju,"while you might encounter Gini impurity values higher than 0.5 in the context of the Iris dataset, this is due to the multiclass nature of the problem and the specific calculation used for multiclass Gini impurity. It doesn't imply that the maximum impurity for multiclass problems is 0.5; that limit applies to the binary case."
+@deeppatel153,"The way he expalined everything smoothly and simply, wow"
+@ewnetuabebe5059,"What an amazing tutorial ever seen, Thank you, Krish, but Have you put all the pdf materials kindly."
+@syedfayeqjeelani54,"Krish, thank you for these wonderful lectures! Much love."
+@MdSaadBinNaeem-004,"I am currently watching this. I am at 12:00 and I am already loving it. 
+I search a lot of channels about Machine learning but the teaching style was not helping me. But here I really liked his way of explaining everything"
+@devangijuneja1790,Thank you sir for explaining the concepts in such a manner that they seem easy to understand...
+@shivanshjha,4:09:00 gini value ranges from 0 to 0.5 only for binary classification
+@sohamnaik8264,Sir I just want to say Thank you to help us gain this knowledge and encourage us to start our data science journey
+@zaaf096,"Great job krish! 
+Thanks for adding the timestamp"
+@rosnawatiabdulkudus6435,You are the best teacher . Regards from Malaysia.
+@thusharapadmanabhan9356,You are great!! That's all I need to say after this class.
+@pragneshsolanki8243,Please upload NLP in depth tutorials in 6-7 hours.
+@bea06abhishekranjitbarua75,"Completed the entire session..I can proudly say one thing, if anyone follows this session with notes and revision..can crack any of the ML jobs thank you Brother"
+@SuperWhatusername,"Its 1 hour now, super explanation, Thanks so much Krish !!!"
+@manavjain9750,3:06:50 amazing explanation!
+@muhammadzakiahmad8069,"Why is Random forest not effected by Outlier?
+
+Ans on Google:
+The intuitive answer is that a decision tree works on splits and splits aren't sensitive to outliers: a split only has to fall anywhere between two groups of points to split them."
+@tohfasiddikabarbhuiya24,"I appreciate the content. It provides in depth clarity as well as connection of next topic with the previous topic covering why it is needed, what it is. This makes the flow of the content easy to grasp and remember. Amazing!"
+@anujaalias4105,Other than this video which all videos needed to watch in order to complete machine learning
+@101_avikghosh6,Much needed video sir.....sab video hain par apka....️
+@tech_geek2103,"bias => errors / incorrect assumptions
+1. if model performs better with training dataset => low bias 
+2. if model performs bad with training dataset => high bias
+easy..!"
+@padhaidotcom9276,"very nice voice, no confusion for listening"
+@drbrk8789,"Really appreciate to you sir. your explanation is very understandable sir.
+Thank you sir."
+@pratikjanani743,"Great video, thanks Krish!"
+@ShobhaSharma-kq9hy,Thanks krish. Superb delivery.
+@sangeet5403,i hate ads on this channel
+@mdodamani642,"Thank you Krish, so helpfull, as mine is commerce background i feel tuff but understanding the concepts"
+@vinayaksharma3581,"1:15:13   Underfitting should be High Bias,Low Variance"
+@mylaser2111,"Wonderful explanation for machine learning, thank you Krish"
+@rajmachawalanddahi3719,"@krish, I think there is a mistake in the practical implementation of the linear, ridge regression, Since u used negative MSE, ur rdige regression was actually better than ur linear one. In normal MSE scores, more the value - worse the model, in negative MSE scores this would change."
+@AnuragGupta-19,Sunday spent well !! ️
+@littlecreative4097,"thank you for such a informative video Krish Naik.can you make video on standard scalar ,feature transformation another preprocessing on data before model implementation"
+@somdebsar7378,"Sir, you are a next to god to help me learn machine learning!"
+@bea06abhishekranjitbarua75,"Would really
+
+Like to thank u brother..that we have a mentor like you ..Forbthe first time I went for an mnc fir the face to face interview for data scientist role, can tell have answers confidently after watch ur video and following the content.. thank you"
+@radha7492,I don't know if my comment gets an attention or not but I just wanted to say that krish naik sir ki ek ek video itni jyada acchi h and main sbko recommend krungi ye videos agr apko data science data analyst machine learning ki intern and job Leni h. Krish sir ...thank you soo much...apki videos se meko foreign me internship mil gyi h...apki videos is so so good...thank you so much...and these are so far the best videos in terms of everything when it comes to learning
+@mohomednafras8509,"Clear information, clarify every important point cover all topics. Thanks krish I participated you live session also..."
+@maths_impact,"Hello sir,  can you please make a video of improved Gini index algorithm for feature selection.  I have read so many research papers where Improved Gini index algorithm used not simply Gini index. I know you have a very good knowledge and you can make it easily. Me and my friends will wait for the video."
+@khatiwadaAnish,Thanks by bringing multiple live stream into a same video
+@tarabalam9962,great explanation of so many algorithms in a short time
+@rupalikhare3330,You are really good teacher
+@rururu_en,"Highly recommend this video. Dont look any further for a classical ML methods. 
+
+Couple of notes:
+Should've explain logistic regression from the odds, log odds part imo.
+Also best ridge/lasso regression explanation i've seen and i've seen a lot. the only thing to add is since we have squares the whole 'slope' parameter will be a hypersphere in an n dimensional space of weights. And so it will not touch 0 at any point basically, will stop before."
+@pnaik95,Very well explained....thank you sir
+@deepakvdesale,"Krish, you have been like a brother to me when it came to understanding machine learning. Hope to meet you some day."
+@ryanondocin3731,Great video! I think your Bias definition is backwards @5:38:37
+@adityakumar8442,outstanding session with precise and quality knowledge
+@chinmay4452,"05:38:37 If data performs well on training data it is Low Bias right?
+06:25:30  How you are multiplying the maatrices? 2*1 and 1*2 will not give a constant value it gives 2*2 matrix."
+@a2yautomobile931,wow! very useful content
+@ShlokaGupta-p6r,Love the way Krish teaches!
+@chinmay4452,"Definitely not the beginner-friendly!! But you will get an idea of all the Algorithms. Watch if you are revising concepts. He never starts from basics. I needed to do many searches, pausing this video."
+@jagankarukonda,"Definitely good and great refresher who has exposure in ML,STATS and MATH(calculus and Algebra)but  not for absolute beginners.... , if you want to learn  ML without prior knowledge, Andrew's course in coursera is the best, you can audit the course for free over there."
+@jaynaganeshwala9184,from this you make AI ML interesting.
+@manavjain9750,"sklearn dataset doesn’t have the Boston house pricing dataset 
+So in that case you can fetch the dataset from original source ..which is mentioned in the if you run the code given by krish"
+@QasimsDesk,Wah Wah - Excellent Video
+@tanvirhossain5475,no option to give more likes...love from bangladesh.
+@mohammadashrafulhoque7231,Could you mind to share the notes you have used for this amazing video I have ever seen in the internet. Please as It will help us a lot to go with your lecture I think.
+@masoudthaj1335,"In 1:25:50,
+When we're talking about getting slope closer to zero. It is definitely in between 0 and 1. So squaring them in ridge will definitely make them smaller. So I dont get the explanation that you're giving.
+Can we say that for a feature when it is not that useful, while computing lasso cost function(say LCF), LCF increases faster due to mod values of slopes(in between 0 and 1) but the ridge cost function(RCF) increases slowly as the squared values of slope will decrease the increasing rate of RCF? Here I am talking about the change in LCF and RCF with respect to increasing lambda values.
+So, the Lasso will give optimal slope equal to zero when lambda is increased. But Ridge might not give zero slope even with higher lambdas due to slowly increasing rcf wrt increasing lambdas.
+
+Please refer this link and give an explanation to your statements made at the above-mentioned timestamp:"
+@arvinthsss7959,"This is an excellent collection, thanks krish for this:)))"
+@बिहारीभायजी,"Thanks sir, thank you for merging all videos"
+@AnshIITMandi,there is a 0 multiplied by -∞ in the second term at 3:36:11
+@gnanasekars617,"Thanks for the video Sir, You mentioned Andrew NG and gave credits to him, one day I will say that I learned from Krish Naik Sir to my friends and colleagues"
+@adipurnomo5683,Clear explained
+@explore.with.darshan,2:32:33 ye badhiya tha guru
+@srikanthnimmala4457,thank you soo much sir for your great explanation
+@chandramoulireddy9636,"sir, it's very useful algorithm. i am following this . thanks"
+@ShubhamMishra-il2px,you should also tell about how things change for multiclass classification problems
+@manishkumargupta4368,"48:57
+56:00
+1:02:00
+1:05:00"
+@sethusaim1250,Thank you for putting everything together ️
+@footballfreez3846,Amazing teaching skills
+@DevangiJuneja,Thank you sir for making it this concise
+@Sanyat100,u r da best !!!!!
+@priyankakutiyare6487,best explaination!!!!!!!!!!!!!!!!!!!
+@ScirelSage,"This lecture series is amazing ,a slight correction I found in confusion matrix, please correct it ( your TN should be FN and FN should be TN) ...I think so"
+@mdmuzakkirhussain9147,"Can you please share the notes prepared during this session, it will be enough for a quick revision"
+@akashyadav5891,Thank you soo much sir for ur efforts
+@rahulbatish8704,lasso is submission of abs(slope) not addition of slopes ka absolute
+@Gopinath-rl9yy,Vathiyare.........
+@jaishivaji6702,"Sir , please upload NLP  tutorial for beginners"
+@codewithemmaprime,Best Machine learning content out there.
+@reetikasingh2198,great
+@CodeSnap01,a thousand dollar course just free. thankyou krish sir.
+@manavjain9750,"2:36:00 @krishnaik06 explained that in linear regression, the cost is -37, whereas in Ridge regression cost is -32 taking negative mean squared error -37 is a better performing model, could you explain how?"
+@genai142Kumar,"Thank you Krish, this is very helpful. I'm beginner, is it possible to get the notes of the video?"
+@pankajvidyarthi,Thank you for this wonderful session. Can we have slides of this session?
+@harshitalalwani8127,AMAZING CONTENT!!!
+@akashlal3470,17:55 KNN comes under supervised learning
+@tiyasadey2211,Thank you so much Sir.
+@viralmathura,Thank you krish sir
+@Career2.4.7Official,"very basic concepts, good for only sem exams"
+@rafibasha4145,"5:38:29,please clarify on the statement .how model has high bias when its performing well on training data"
+@mahir76453,"Understanding R-Squared and Adjusted R-Squared
+
+Scenario
+
+Suppose we are working on a problem where we aim to predict the price of a house. Initially, we use one feature—the number of bedrooms—and obtain an R-squared (Δ²) value of 85%. This means that 85% of the variation in house prices is explained by the number of bedrooms.
+
+Next, we add another feature—the location of the house—which is strongly correlated with house price. As expected, the R-squared value increases to 90%, indicating an improved model.
+
+Now, we introduce an irrelevant feature, such as the gender of the person living in the house. Gender has no logical relationship with house price, yet the R-squared value increases to 91%.
+
+This happens because R-squared always increases (or remains the same) when new features are added, even if those features are not actually useful. This can lead to a misleading interpretation, as a model with irrelevant variables might appear to perform better than a simpler, more meaningful model.
+
+The Problem with R-Squared
+
+R-squared increases when more features are added, even if they are not useful.
+
+It does not penalize for adding irrelevant variables.
+
+A model with a higher R-squared may not necessarily be the best model.
+
+Solution: Adjusted R-Squared
+
+To counteract this issue, we use Adjusted R-Squared, which modifies the R-squared value by penalizing unnecessary features.
+
+Formula for Adjusted R-Squared
+
+
+
+where:
+
+ = R-squared value
+
+ = Number of observations (data points)
+
+ = Number of independent variables (features)
+
+Why Adjusted R-Squared?
+
+Prevents misleading improvement: Unlike R-squared, adjusted R-squared does not always increase when new features are added.
+
+Penalizes unnecessary variables: If an added feature does not improve the model significantly, adjusted R-squared will decrease instead of increasing.
+
+Helps in feature selection: It ensures that only meaningful features contribute to the model’s predictive power.
+
+Effect of Increasing Predictors (P)
+
+As we increase the number of predictors (p), the denominator (n - p - 1) decreases. If the newly added feature is not correlated with the target variable, the numerator (1 - R²)(n - 1) remains large. When dividing a larger numerator by a smaller denominator, the fraction increases, making 1 - (larger fraction) smaller. This leads to a decrease in adjusted R-squared, even though R-squared itself may have increased.
+
+This explains why adjusted R-squared is always less than or equal to R-squared.
+
+
+Conclusion
+
+While R-squared is a good indicator of model performance, it can be misleading when adding unnecessary features. Adjusted R-squared provides a more reliable evaluation by penalizing irrelevant variables, ensuring the model remains both accurate and interpretable. Additionally, since Adjusted R-Squared accounts for the number of predictors, it will always be less than or equal to R-Squared—an important concept often tested in interviews."
+@SantoshKumar-hr3jz,Yes The Best Video on ML
+@oishikdas6127,sir i cant find  the  materials in the below link.but the the video is just awesome
+@suparnobanerjee3018,Bookmark : 31:00
+@bajrangsharma3308,I am watching this video now but could not fetch this boston housing prices data set as sk learn maintainers are telling us strongly not to use this dataset..how can i complete this tutorial now??@krishnaik sir
+@onkarpatil3756,Thank you very much...
+@eswarchandvuppala621,Thanks a lot for these complete ML lectures
+@30.ashishyadav,Watching it to revise my concepts before my internal exams. I have exams in 7 days.
+@rushikeshnale_iitroorkee,I am watching this for GATE DA 2024
+@taqikhan5418,I want to predict the next location of a person based on last locations. which algorithm will work?
+@cindyrojas8278,Super!!!!!
+@kushagrasingh7731,Kindly note the order of y_pred and y_test matter when calculating r square or any of the scores. Thanks
+@vineetkumarsoni2979,"Sir one request also provide certificate for this type of courses 
+That is a proof of time investment"
+@SakshamSingh-lx8bb,amazing content! but ads after every 5 mins is a bit annoying and distracting!!
+@sahelidutta6939,AWESOME!
+@SantK1208,Amazing tutorial
+@kshitijbagga1601,"Sir, if the value of the weight is already close to nil, then squaring it would make it closer to 0 instead of increasing it. So wouldn't Ridge Regression be a better algorithm for eliminating unimportant features in this case?"
+@sudhirmallick1716,"Thank You Sir, for this vdo"
+@riteshdutta4158,Thanks for posting this
+@manasranjansethi4372,krish at 52:06 during derivative at j==o how it comes square when we are derivative wrt to theta 0
+@AshiqFathima-o5h,You made linear regression very complex in this vedio..for a beginner its too much
+@callbackcats669,"starting it now for a revision purpose , lets see...
+i will give a review here after that"
+@sanketjaisingpure7028,"Krish Sir, the cost function always gives us the positive value due to squre of error between the point and line, then how 46:15 you mention cost function as negative"
+@divyashri7966,Thank you
+@explore.with.darshan,2:34:31 ye kis line me aa gaye aap
+@Trut379,Thankyou so much sir
+@nikitasinha8181,Thank you so much sir
+@telusukondifirstuu9221,Thank you  Sir
+@pragyanparimmitapattanaika7602,sir i can't find note so plz send link to download note. thank you sir for this great video
+@shreyanshdewangan984,awsm video sir
+@ajaykushwaha4233,"Hi Krish, we have pycaret library which you have shown in one of your video, then is it advisable to use or we need to create individual model and compare them and finalise one, kindly advise."
+@counterside9576,My entire sem in 6 hours
+@AlamKhan-ps3hs,"i Have a question at 1:40:08, what if the outlier above the point 1, i mean vertically upward?"
+@054-ece-sheraphineshovan2,"Sir, the link you have given to access the notes is not working. Can you update the notes link"
+@MaheshBhaiYt,Thanq u sir
+@vaibhavkumarbiradar4776,I have interview for associate decision scientist I am watching this for preparation
+@devisriprasad119,"All the maths that learnt while preparing for jee 
+Helping here"
+@trib4992,"Hi,sir the material link is not working and thanks for the wonderful content"
+@lhxperimental,53:03 The equations are not clear. How is it working out? There are also some mistakes which confuses the reader about whether the parts they don't understand are silly errors or something they haven't understood. I was really looking forward to learning but don't want to get my fundamentals wrong. I really wish you explained the equations without assuming that the viewer will be able to weed out the silly mistakes or intuitively understand the skipped steps..
+@revathib9571,"hi Krish, the video was awesome. However why are we using GridSearchCv specifically for ridge and lasso and not normal linear regression"
+@bestofall5012,Can I study this 6 hours plus video instead of the formal playlist you dropped earlier
+@amanmishra5409,sir pls hands_on me thoda  aur samjhaya kijiye code ko
+@gmanjunathbe,Hi Not able to locate the community code and power point. please enable it
+@nanditsharma8670,"Sir in your machine learning playlists of Hindi and English have vast difference in quality as well as quantity, why so?"
+@gauravkumar-rq4oe,unable to find the class materials in community section
+@CharanSaiAnnam,Naive Bayes explanation
+@TreBlass,"I don't understand at around @2:32:00, why are we not using Linear Regression directly, as there's no case of overfitting. Let me know if I make sense here, but overfitting would be there if our training model had shown 100% accuracy. We haven't checked that, and are using ridge and lasso. Please help me understand. I believe we should only have used Linear Regression for our purpose. Thanks"
+@imsouvikkarmakar,3:15:38 Answer is = Yes
+@MySelfSubhajit,"Sir, I have  doubt in underfitting. it's variance should be low or high?"
+@avinashmirchandani8731,When start live lecture on you tube
+@telakovela2391,xgboost - similarity calculation is wrong. the numerator is sum of squares and not square of sum
+@CocoTimeOfficial,your material link is not exist now...please krish sir send new link to study this lecture please krish sir this the humble request
+@sanchitdeepsingh9663,thanks sir
+@rahulpalivela1449,"sir but wasn't it underfitting in the case of linear , ridge regression when you used r-squared the accuracy of testing data was high compared to the training data ."
+@syedsiddiq4450,16:08 Based on customer segmentation later on we can decide classification or regression please someone explain this.
+@amitjajoo9510,sir please create a video on complete sql course
+@priyanknaik4887,thank you sirrr
+@vamsikrishnaravilla757,just now completed full  video until 6:37:51 video in 2X mode.. Tq Guruji
+@vivek143mom,"Thanks for the session krish sir, now i am doing practical things, i notice sklearn delete the dataset in new version  so i found some solution below, please check :-
+
+#housing pricing dataset
+from sklearn.datasets import fetch_openml
+# Load the Boston Housing dataset
+df = fetch_openml(name=""boston"", version=1, parser='auto')
+
+
+ some issue also on When using .iloc, it returns a DataFrame, and you need to convert it to a NumPy array or pandas Series for scikit-learn to work with it correctly.
+
+X = dataset.iloc[:, :-1]  # Independent features
+y = dataset.iloc[:, -1]   # Dependent feature
+
+# Convert X and y to NumPy arrays or pandas Series
+X = X.values if isinstance(X, pd.DataFrame) else X
+y = y.values if isinstance(y, pd.Series) else y
+
+Hope this will help to get accurate solutions."
+@SiddharthVerma-lm3sj,@krishnaik06 You are nothing but simply amazing. True help to ones in need. This learning has made a difference to my understanding of ML. This has helped me transition to hands-on.
+@mrrana5358,I would like to inform to everyone if you have watched this vedio and one thing you want to educate to the commentor reader what topics it should be .based on this vedio.
+@namansingh2076,in gradient descent algorithm can we take different learning rate to find optimal thetha0 and thetha1?
+@adarshadas3037,i am currently 4:00:00 in this time stamp and i am honestly not able to understand anything I ma now watching it so that i  CAN prove that iihave watched the entire video only by coping things . people who are starting to watch this video pls remember this video is not for kids who are atrrtacted by fancy data science salary this video is only for those who really want to get deep into statistics and go deep into algebra HIGHLY BORING AND YOU MIGHT FEEL LIKE YOU ARE WATCHING A VAPOUR WARE VIDEO LIKE THERANOS
+@charangowdamn8661,Hi @krish can you please provide the notes of this session
+@VikasGangishetty,"I’m not aiming to become a full-fledged ML Engineer since I’m not very strong in math. But I do want to get started with the basics of machine learning so I can train models and use them in my personal projects.
+
+In this video, I noticed some formulas being used to find the best fit line in linear regression — and honestly, I find that part confusing.
+
+Is it okay to learn ML by focusing on the practical side and skipping the deep math, especially for someone like me who just wants to build and use models?"
+@avinashmirchandani8731,"Complete python, SQL, statistics, please sir upload videos"
+@prajnesharajnarayansingh9121,Why discuss gradient descent in regression when we have OLS estimators. Its just unnecessary.
+@lovedeepsingh5345,will it be possible to get the slides in notes format?
+@abhijeetjain8228,extremely helpful  .. Thanks Sir
+@bosszz1282,Can you make some video like  ml or dl project from scratch?
+@amanmishra5409,2:15:00 se 2:55:00 samjh nahi aya sir thoda aur elaborate kiya kijiye pls
+@kMuhammadRayanAli,3:54:54 hmmm wait what?
+@akshayattri,"linear regression - If you want to keep all +ve values, why didn't put mod instead of square, Divding by 2 doesn't effect cost function ?? Any reasons?? Hard to digest this 2 points"
+@user-rh9wd8nz2z,"Material link not working,please fix it"
+@ಪದ್ಮಹಸ್ತಂ,"Will Non technical students be fitting into this video, how far Bcom grads can catch up with this video. Any leads?"
+@hammerislive4837,"Material link not working,please fix it"
+@vishavgupta3717,Thanks sir
+@nishantsharmaa01,so many adds really disturb the focus from the topic krish. Thanks for complete playlist. But these adds really are not good.
+@manasranjansethi4372,is theta zero consider as slope? you are considering as when theta is zero the line passes through the origin. i think it may be intercept.
+@WtfPANDEY,In linear regression ridge and lasso price database has been removed ! Please add some other file link in comments 2:15:55
+@fallenAngel-cw9ki,2:14:10 timestamp
